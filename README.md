@@ -166,4 +166,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). To report a security problem, follow [SE
 
 ## License
 
-[MIT](LICENSE)
+BusOps is licensed under the [GNU Affero General Public License v3.0](LICENSE). You can use, change and sell it. If you change it and let others use it, including as an online service, you must publish your changed code under the same license.
+
+Copyright (C) 2026 The BusOps authors
